@@ -1,0 +1,5 @@
+en:
+  js:
+    welcome_email:
+      subject: "Welcome to our community!"
+      body: "Hello %{username},\n\nYour account is now active!"
